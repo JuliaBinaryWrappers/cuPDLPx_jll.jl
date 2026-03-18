@@ -1,70 +1,70 @@
 [[cuPDLPx]]
 arch = "x86_64"
 cuda = "12.4"
-git-tree-sha1 = "e1f121df0307ff80063e923efa2f7b750c139e3e"
+git-tree-sha1 = "33229c7d550f17c9af9df7669aff35e643389379"
 libc = "glibc"
 os = "linux"
 
     [[cuPDLPx.download]]
-    sha256 = "29b7b3dc2e90d18518d62b45ab2192c39d32381b22f7c143c681f5f7161b58ca"
-    url = "https://github.com/JuliaBinaryWrappers/cuPDLPx_jll.jl/releases/download/cuPDLPx-v0.2.7+0/cuPDLPx.v0.2.7.x86_64-linux-gnu-cuda+12.4.tar.gz"
+    sha256 = "b5e8d1f63ee5bbc68f3667c971495385b2cd71cf2b677106e87e3e4de77ceda5"
+    url = "https://github.com/JuliaBinaryWrappers/cuPDLPx_jll.jl/releases/download/cuPDLPx-v0.2.8+0/cuPDLPx.v0.2.8.x86_64-linux-gnu-cuda+12.4.tar.gz"
 [[cuPDLPx]]
 arch = "x86_64"
 cuda = "12.5"
-git-tree-sha1 = "3bf34aece190eb3de48c4840003cf3ed679808b4"
+git-tree-sha1 = "1990574ca30fa328641055cef1cc1cb290bb0ea4"
 libc = "glibc"
 os = "linux"
 
     [[cuPDLPx.download]]
-    sha256 = "57dbe6e38d026660c45feb36453670b0ff9410f4d7f0b2c7e5a42461ffe82372"
-    url = "https://github.com/JuliaBinaryWrappers/cuPDLPx_jll.jl/releases/download/cuPDLPx-v0.2.7+0/cuPDLPx.v0.2.7.x86_64-linux-gnu-cuda+12.5.tar.gz"
+    sha256 = "ba6fcf10d5825b88560374e6d815dcfc0b3751ac1512bc95e83b3cac1582ec4c"
+    url = "https://github.com/JuliaBinaryWrappers/cuPDLPx_jll.jl/releases/download/cuPDLPx-v0.2.8+0/cuPDLPx.v0.2.8.x86_64-linux-gnu-cuda+12.5.tar.gz"
 [[cuPDLPx]]
 arch = "x86_64"
 cuda = "12.6"
-git-tree-sha1 = "d61b0375d582d6d5d441befedd4726b5586aff8f"
+git-tree-sha1 = "b892deac030897fe090bb98e288fee284a3abb44"
 libc = "glibc"
 os = "linux"
 
     [[cuPDLPx.download]]
-    sha256 = "3f3413113b8c1be30306a76dd7b72571c24ec90aa3c842d9e997473be015d480"
-    url = "https://github.com/JuliaBinaryWrappers/cuPDLPx_jll.jl/releases/download/cuPDLPx-v0.2.7+0/cuPDLPx.v0.2.7.x86_64-linux-gnu-cuda+12.6.tar.gz"
+    sha256 = "ab0b675efb4355eeaf6ea50942fe6976953b9adff98bd3fb8282f8c4bca8a6d1"
+    url = "https://github.com/JuliaBinaryWrappers/cuPDLPx_jll.jl/releases/download/cuPDLPx-v0.2.8+0/cuPDLPx.v0.2.8.x86_64-linux-gnu-cuda+12.6.tar.gz"
 [[cuPDLPx]]
 arch = "x86_64"
 cuda = "12.8"
-git-tree-sha1 = "781b30961007fecfdf1de09a82b570799e8bd000"
+git-tree-sha1 = "3556d53d4c4cc6c7ec2108a45b281620b90ca7c4"
 libc = "glibc"
 os = "linux"
 
     [[cuPDLPx.download]]
-    sha256 = "0c9ef3086bad79ee0801a0bbf1c44a8c6b887dc276e033c12185048fdcb90a03"
-    url = "https://github.com/JuliaBinaryWrappers/cuPDLPx_jll.jl/releases/download/cuPDLPx-v0.2.7+0/cuPDLPx.v0.2.7.x86_64-linux-gnu-cuda+12.8.tar.gz"
+    sha256 = "f2e918fd0f046750bfbac14dc5bedc4bcd7c786f3a48ac25d1f6a37ef59062f1"
+    url = "https://github.com/JuliaBinaryWrappers/cuPDLPx_jll.jl/releases/download/cuPDLPx-v0.2.8+0/cuPDLPx.v0.2.8.x86_64-linux-gnu-cuda+12.8.tar.gz"
 [[cuPDLPx]]
 arch = "x86_64"
 cuda = "12.9"
-git-tree-sha1 = "9af049d6673a6cf81e47b6cd42791d8cae89aa6c"
+git-tree-sha1 = "fe764b4e8a21e76b4f5df7375114c8c56f4e1614"
 libc = "glibc"
 os = "linux"
 
     [[cuPDLPx.download]]
-    sha256 = "f22df53e34437c11270876d54e995a2548f5ca6600a259829e8255dd148da192"
-    url = "https://github.com/JuliaBinaryWrappers/cuPDLPx_jll.jl/releases/download/cuPDLPx-v0.2.7+0/cuPDLPx.v0.2.7.x86_64-linux-gnu-cuda+12.9.tar.gz"
+    sha256 = "8a53c806ae2ee33a72bd54e18c352def8fe2858e7adfe916daafbc8f2a89b298"
+    url = "https://github.com/JuliaBinaryWrappers/cuPDLPx_jll.jl/releases/download/cuPDLPx-v0.2.8+0/cuPDLPx.v0.2.8.x86_64-linux-gnu-cuda+12.9.tar.gz"
 [[cuPDLPx]]
 arch = "x86_64"
 cuda = "13.0"
-git-tree-sha1 = "1ec83a402891310b955e9eef78b5e17f3d90ff32"
+git-tree-sha1 = "71284f3a75959052467cdea190aa966e9b4cb0a3"
 libc = "glibc"
 os = "linux"
 
     [[cuPDLPx.download]]
-    sha256 = "1d544711996ff08d06a4e5fbcafc413248a7376bf969b73e6ac0ba44895e28dc"
-    url = "https://github.com/JuliaBinaryWrappers/cuPDLPx_jll.jl/releases/download/cuPDLPx-v0.2.7+0/cuPDLPx.v0.2.7.x86_64-linux-gnu-cuda+13.0.tar.gz"
+    sha256 = "08f5f6275cca2139dc6267a63bf3679c3f36fd5c4e0f9c93ff9f77445aa5d354"
+    url = "https://github.com/JuliaBinaryWrappers/cuPDLPx_jll.jl/releases/download/cuPDLPx-v0.2.8+0/cuPDLPx.v0.2.8.x86_64-linux-gnu-cuda+13.0.tar.gz"
 [[cuPDLPx]]
 arch = "x86_64"
 cuda = "13.1"
-git-tree-sha1 = "87dcb39f05e136a76b5a4f1823908cc989853b74"
+git-tree-sha1 = "c3e9d9438ca91cd9795dfccbf73793105bf2a1b2"
 libc = "glibc"
 os = "linux"
 
     [[cuPDLPx.download]]
-    sha256 = "1e9c6bcca7f39197bfc2fc1528fa5ea36981daa5c97629065cabaa218d92a967"
-    url = "https://github.com/JuliaBinaryWrappers/cuPDLPx_jll.jl/releases/download/cuPDLPx-v0.2.7+0/cuPDLPx.v0.2.7.x86_64-linux-gnu-cuda+13.1.tar.gz"
+    sha256 = "ce0040306ab528cf33213e93c3866b9ec5eb3fa08a4d09a6cb51c2b132a6cc7c"
+    url = "https://github.com/JuliaBinaryWrappers/cuPDLPx_jll.jl/releases/download/cuPDLPx-v0.2.8+0/cuPDLPx.v0.2.8.x86_64-linux-gnu-cuda+13.1.tar.gz"
